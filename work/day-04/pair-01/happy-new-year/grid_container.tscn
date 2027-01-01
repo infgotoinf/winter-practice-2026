@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cm4fu81nq1l6g"]
+
+[ext_resource type="FontFile" uid="uid://bmocahywiqi64" path="res://freefont-ttf/FreeSans.ttf" id="1_gwmu0"]
+[ext_resource type="Script" uid="uid://uusxfhw2epny" path="res://button.gd" id="1_rxlgd"]
+
+[node name="GridContainer" type="GridContainer" unique_id=1303412035]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -314.0
+offset_top = -116.86749
+offset_right = 314.0
+offset_bottom = 116.86749
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+offset_transform_enabled = true
+
+[node name="Label" type="Label" parent="." unique_id=126285968]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("1_gwmu0")
+theme_override_font_sizes/font_size = 38
+text = "Рекомендую включить звук ы"
+
+[node name="Button" type="Button" parent="." unique_id=401472772]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_fonts/font = ExtResource("1_gwmu0")
+theme_override_font_sizes/font_size = 36
+text = "Запустить поздравление"
+script = ExtResource("1_rxlgd")

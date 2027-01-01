@@ -1,0 +1,298 @@
+[gd_scene format=3 uid="uid://bqucqgh3kqgyw"]
+
+[ext_resource type="FontFile" uid="uid://dxqskuo5meyh7" path="res://freefont-ttf/FreeSerifItalic.ttf" id="1_luquw"]
+[ext_resource type="Texture2D" uid="uid://bcd2vlguc8orx" path="res://snow.png" id="2_qd8wf"]
+[ext_resource type="Script" uid="uid://d0d0vmkjbqmpq" path="res://label.gd" id="2_stvwr"]
+[ext_resource type="AudioStream" uid="uid://dv82t0o84uqp4" path="res://ohoho.wav" id="2_tbyhh"]
+[ext_resource type="Texture2D" uid="uid://qptfm1msxdqj" path="res://snow2.png" id="3_5mkvq"]
+[ext_resource type="Script" uid="uid://bibgtppsus7eg" path="res://label_2.gd" id="3_b3wb5"]
+[ext_resource type="Script" uid="uid://bsqahq4uiiex3" path="res://audio_stream_player_2.gd" id="3_cuejx"]
+[ext_resource type="AudioStream" uid="uid://v4g2b304snft" path="res://novi-goyda.mp3" id="4_7effp"]
+[ext_resource type="AudioStream" uid="uid://cvirib7dqd7gr" path="res://e.wav" id="4_dpekm"]
+[ext_resource type="AudioStream" uid="uid://3qx8p4uib03c" path="res://06. Bad To The Bone.mp3" id="4_lgsvb"]
+[ext_resource type="Texture2D" uid="uid://bujrgtdwlrqiy" path="res://snow3.png" id="4_rym4d"]
+[ext_resource type="Script" uid="uid://b41gf8bju1mvu" path="res://label_3.gd" id="4_u1abs"]
+[ext_resource type="Script" uid="uid://bug5ou11xa3q5" path="res://audio_stream_player_3.gd" id="5_dpekm"]
+[ext_resource type="Script" uid="uid://c44ie7ervg17u" path="res://label_4.gd" id="5_g3e7m"]
+[ext_resource type="AudioStream" uid="uid://cvgv58302ceul" path="res://emae.wav" id="5_wdsst"]
+[ext_resource type="AudioStream" uid="uid://dons1yxm8fmx2" path="res://ptsh.wav" id="6_cw2xn"]
+[ext_resource type="Script" uid="uid://bswobf4nrbtk4" path="res://label_5.gd" id="6_u6mt2"]
+[ext_resource type="Texture2D" uid="uid://d3geie0ismua5" path="res://santa.png" id="11_5mkvq"]
+[ext_resource type="Script" uid="uid://hrorqy11bkml" path="res://video_stream_player.gd" id="11_rym4d"]
+[ext_resource type="Script" uid="uid://r1kcf8xajuf7" path="res://texture_rect_5.gd" id="12_311mo"]
+[ext_resource type="Script" uid="uid://knq0q3fvguuh" path="res://texture_rect_4.gd" id="14_4x2qp"]
+[ext_resource type="Texture2D" uid="uid://bkj08x4gxh467" path="res://cd287796754ee5c62d1e7a70cd979ed3.jpg" id="19_4jsme"]
+[ext_resource type="Script" uid="uid://dkdst5im3d2ik" path="res://texture_rect_8.gd" id="20_wdsst"]
+[ext_resource type="FontFile" uid="uid://dg3ywier1v72y" path="res://freefont-ttf/FreeSansBold.ttf" id="21_cw2xn"]
+
+[sub_resource type="VideoStreamTheora" id="VideoStreamTheora_fkigr"]
+file = "res://video.ogv"
+
+[sub_resource type="VideoStreamTheora" id="VideoStreamTheora_0e7c4"]
+file = "res://firework.ogv"
+
+[sub_resource type="VideoStreamTheora" id="VideoStreamTheora_6sywi"]
+file = "res://kristigocouple2024.ogv"
+
+[node name="PanelContainer" type="PanelContainer" unique_id=386579599]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+offset_transform_enabled = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1927567601]
+stream = ExtResource("4_7effp")
+volume_db = 2.552
+autoplay = true
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=730149406]
+stream = ExtResource("2_tbyhh")
+volume_db = 5.134
+script = ExtResource("3_cuejx")
+
+[node name="AudioStreamPlayer4" type="AudioStreamPlayer" parent="." unique_id=210440182]
+stream = ExtResource("4_dpekm")
+volume_db = -2.507
+script = ExtResource("3_cuejx")
+
+[node name="AudioStreamPlayer5" type="AudioStreamPlayer" parent="." unique_id=187507209]
+stream = ExtResource("5_wdsst")
+volume_db = -10.163
+script = ExtResource("3_cuejx")
+
+[node name="AudioStreamPlayer6" type="AudioStreamPlayer" parent="." unique_id=1308374979]
+stream = ExtResource("6_cw2xn")
+script = ExtResource("3_cuejx")
+
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=161144127]
+stream = ExtResource("4_lgsvb")
+script = ExtResource("5_dpekm")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=1609554310]
+layout_mode = 2
+offset_transform_scale = Vector2(1.12, 1.905)
+texture = ExtResource("2_qd8wf")
+expand_mode = 1
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=594213095]
+repeat_size = Vector2(1024, 1024)
+autoscroll = Vector2(-25.435, 110)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1601435604]
+texture_repeat = 2
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_5mkvq")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3072, 2048)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=213580086]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+offset_transform_scale = Vector2(1.12, 1.905)
+texture = ExtResource("4_rym4d")
+expand_mode = 1
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=1303412035]
+custom_minimum_size = Vector2(0.03, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+
+[node name="Label" type="Label" parent="GridContainer" unique_id=970952309]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0)
+theme_override_fonts/font = ExtResource("1_luquw")
+theme_override_font_sizes/font_size = 36
+text = "С новым Годам поздравляю,"
+script = ExtResource("2_stvwr")
+
+[node name="Label2" type="Label" parent="GridContainer" unique_id=1482521867]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_luquw")
+theme_override_font_sizes/font_size = 36
+text = "щастья, радости желаю,"
+script = ExtResource("3_b3wb5")
+
+[node name="Label3" type="Label" parent="GridContainer" unique_id=1947198968]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_luquw")
+theme_override_font_sizes/font_size = 36
+text = "Чтоб всё было крута класс,"
+script = ExtResource("4_u1abs")
+
+[node name="Label4" type="Label" parent="GridContainer" unique_id=1265912928]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_luquw")
+theme_override_font_sizes/font_size = 36
+text = "пампарам,"
+script = ExtResource("5_g3e7m")
+
+[node name="Label5" type="Label" parent="GridContainer" unique_id=1132779528]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("1_luquw")
+theme_override_font_sizes/font_size = 36
+text = "парампампамс."
+script = ExtResource("6_u6mt2")
+
+[node name="TextureRect5" type="TextureRect" parent="." unique_id=1954586066]
+texture_repeat = 2
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(114.155, -119.88)
+offset_transform_scale = Vector2(0.28, 0.28)
+offset_transform_visual_only = false
+texture = ExtResource("11_5mkvq")
+stretch_mode = 4
+script = ExtResource("12_311mo")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="TextureRect5" unique_id=2062272010]
+layout_mode = 0
+offset_left = -319.16
+offset_right = 1600.84
+offset_bottom = 1080.0
+scale = Vector2(0.53, 0.53)
+size_flags_horizontal = 0
+size_flags_vertical = 8
+offset_transform_position = Vector2(181.88, -162.575)
+offset_transform_scale = Vector2(0, 0)
+stream = SubResource("VideoStreamTheora_fkigr")
+volume_db = -6.67
+loop = true
+script = ExtResource("11_rym4d")
+
+[node name="TextureRect4" type="TextureRect" parent="." unique_id=1666842723]
+texture_repeat = 2
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 8
+offset_transform_enabled = true
+offset_transform_position = Vector2(114.155, 115.59)
+offset_transform_scale = Vector2(0.5, 0.5)
+offset_transform_visual_only = false
+texture = ExtResource("11_5mkvq")
+stretch_mode = 4
+script = ExtResource("14_4x2qp")
+
+[node name="TextureRect7" type="TextureRect" parent="." unique_id=1859173304]
+texture_repeat = 2
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+offset_transform_enabled = true
+offset_transform_position = Vector2(118.22, -176.425)
+offset_transform_scale = Vector2(0.265, 0.265)
+offset_transform_visual_only = false
+texture = ExtResource("11_5mkvq")
+stretch_mode = 4
+script = ExtResource("12_311mo")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="TextureRect7" unique_id=1649290120]
+layout_mode = 0
+offset_right = 220.0
+offset_bottom = 220.0
+scale = Vector2(2.56, 2.56)
+size_flags_horizontal = 0
+size_flags_vertical = 8
+offset_transform_position = Vector2(181.88, -162.575)
+offset_transform_scale = Vector2(0, 0)
+stream = SubResource("VideoStreamTheora_0e7c4")
+volume_db = -6.67
+loop = true
+script = ExtResource("11_rym4d")
+
+[node name="TextureRect6" type="TextureRect" parent="." unique_id=1732949064]
+texture_repeat = 2
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+offset_transform_enabled = true
+offset_transform_position = Vector2(-114.945, -134.625)
+offset_transform_scale = Vector2(0.44, 0.44)
+offset_transform_visual_only = false
+texture = ExtResource("11_5mkvq")
+stretch_mode = 4
+script = ExtResource("12_311mo")
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="TextureRect6" unique_id=1689814582]
+layout_mode = 0
+offset_right = 220.0
+offset_bottom = 212.0
+scale = Vector2(2.67, 2.67)
+size_flags_horizontal = 0
+size_flags_vertical = 8
+offset_transform_position = Vector2(181.88, -162.575)
+offset_transform_scale = Vector2(0, 0)
+stream = SubResource("VideoStreamTheora_6sywi")
+volume_db = -6.67
+loop = true
+script = ExtResource("11_rym4d")
+
+[node name="Label" type="Label" parent="TextureRect6" unique_id=742127563]
+layout_mode = 0
+offset_left = 388.57
+offset_top = 145.475
+offset_right = 468.57013
+offset_bottom = 394.475
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_constants/outline_size = 37
+theme_override_fonts/font = ExtResource("1_luquw")
+theme_override_font_sizes/font_size = 159
+text = "7"
+
+[node name="TextureRect8" type="TextureRect" parent="." unique_id=1505658691]
+texture_repeat = 2
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 8
+offset_transform_enabled = true
+offset_transform_position = Vector2(-57.545, 209.35)
+offset_transform_scale = Vector2(0.34, 0.34)
+offset_transform_visual_only = false
+texture = ExtResource("19_4jsme")
+stretch_mode = 4
+script = ExtResource("20_wdsst")
+
+[node name="Label" type="Label" parent="TextureRect8" unique_id=2071546259]
+layout_mode = 0
+offset_left = 24.56
+offset_top = 126.855
+offset_right = 724.56024
+offset_bottom = 375.8552
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_colors/font_color = Color(1, 0.5647059, 0.30588236, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("21_cw2xn")
+theme_override_font_sizes/font_size = 83
+text = "C Новым Гойдам"
